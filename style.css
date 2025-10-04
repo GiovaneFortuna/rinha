@@ -1,0 +1,27 @@
+.quadrado {
+  height: 200px;
+  width: 200px;
+  background-color: red;
+
+  align-items: center;
+}
+
+.container {
+  width: full;
+  height: full;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative; /* Posicionamento relativo */
+  animation: float 6s ease-in-out infinite; /* Propriedades da animação */
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px); /* Posição inicial e final */
+  }
+  60% {
+    transform: translateY(-20px); /* Posição de subida */
+  }
+}
